@@ -10,8 +10,8 @@ import os
 
 ENTRY = (
     "Hey, past me \u2014 that 3 a.m. \u2018guaranteed 10x\u2019 coin you\u2019re about to "
-    "ape your whole paycheck into? The chart only goes down from here. "
-    "Close the tab, keep the rent money, go to sleep."
+    "ape your whole paycheck into? It dumps 90% by Friday and never comes "
+    "back. Close the tab, keep the rent money, go to sleep."
 )
 
 

@@ -6,7 +6,7 @@
 
 One line addressed to my past self, moments before the trade I regret most, written by a pure-stdlib Python program to `/output/entry.txt` for make.fun's "One Line to Your Past Self Before That Trade".
 
-> Hey, past me — that 3 a.m. ‘guaranteed 10x’ coin you’re about to ape your whole paycheck into? The chart only goes down from here. Close the tab, keep the rent money, go to sleep.
+> Hey, past me — that 3 a.m. ‘guaranteed 10x’ coin you’re about to ape your whole paycheck into? It dumps 90% by Friday and never comes back. Close the tab, keep the rent money, go to sleep.
 
 ## Run it
 
